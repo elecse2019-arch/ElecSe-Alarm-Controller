@@ -1,0 +1,2 @@
+version=1.0.3
+bin_url=https://github.com/elecse2019-arch/ElecSe-Alarm-Controller/releases/download/v1.0.3/ElecSe_Alarm_Controller.bin
