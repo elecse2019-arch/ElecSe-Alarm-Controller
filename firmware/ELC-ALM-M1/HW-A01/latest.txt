@@ -1,2 +1,2 @@
-version=1.0.5
+version=1.0.5-OTA
 bin_url=https://github.com/elecse2019-arch/ElecSe-Alarm-Controller/releases/download/v1.0.5/ElecSe_Alarm_Controller.bin
